@@ -7,7 +7,7 @@ title = "반려동물용품 추천 가이드"
   displayName = "KO"
   isoCode = "ko"
   dateFormat = "2006년 1월 2일"
-  description = "반려동물용품, 애완동물용품 추천 가이드"
+  description = "반려동물용품을 반려동물의 나이와 체형에 맞게 고르는 가이드입니다. 사료·간식·용품별 선택 기준과 구매 전 확인 사항을 정리합니다."
   copyright = "© { year } 반려동물용품 추천 가이드"
 
 [params.author]
